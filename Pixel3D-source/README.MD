@@ -1,4 +1,4 @@
-# Pixel3D Workspace for Pixelorama (v3.2)
+# Pixel3D Workspace for Pixelorama (v0.1)
 
 Install: drop `Pixel3D.pck` on Pixelorama (or Edit > Preferences > Extensions > Add extension), enable, restart.
 The file name must stay `Pixel3D.pck`. Open it from the **Pixel3D** menu (before View).
