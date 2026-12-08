@@ -1,0 +1,10 @@
+{
+  "name": "Pixel3D",
+  "display_name": "Pixel3D Workspace",
+  "description": "A pixel-art 3D modeling workspace for Pixelorama: build models from primitives, shade them with palette ramps, outline them, and send the render (or a turntable) straight into your project.",
+  "author": "Pixel3D",
+  "version": "3.2",
+  "supported_api_versions": [5, 6, 7, 8],
+  "license": "MIT",
+  "nodes": ["Main.tscn"]
+}
